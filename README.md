@@ -1,114 +1,89 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3500&pause=900&color=6366F1&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Rana+Muzamil;Senior+Full+Stack+Developer;I+solve+business+problems+with+software;Restoration+tech+%E2%80%A2+SaaS+%E2%80%A2+AI+products" alt="Rana Muzamil" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3800&pause=1000&color=0D9488&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Rana+Muzamil;You+bring+the+idea.+I+ship+the+product.;Software+that+solves+real+business+problems" alt="Rana Muzamil" />
 
 <p>
-  <img src="https://img.shields.io/badge/Senior-Full%20Stack%20Developer-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Problem%20Solving-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20to-New%20Projects-14b8a6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Senior-Full%20Stack%20Developer-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-New%20Projects-0F172A?style=for-the-badge" />
 </p>
 
 </div>
 
 ---
 
-### About me
+### About
 
-Most projects that land on my desk don't start with a spec. They start with a problem: a slow manual process, a system that can't keep up, a team buried in spreadsheets, or an idea that needs to become a real product fast.
+**I help businesses turn ideas and messy processes into software that works.**
 
-That's the part I like. I figure out what's actually going on, decide what to build, and then build it end to end: frontend, backend, database, integrations, AI and deployment.
+Senior full stack developer building web products for startups and growing businesses.
 
-A big part of my recent work has been in the **restoration and disaster recovery industry**, building the platforms that companies use to train people, manage jobs and run their day to day operations.
+My work covers the full lifecycle: planning the product, designing the architecture, building the frontend and backend, connecting third-party services and AI, and shipping to production. I'm at my best when there's a real business problem to solve and the path to the solution isn't obvious yet.
 
-- Senior full stack developer working mainly with Next.js, React, TypeScript and Node.js
-- I own projects from the first conversation to production, and after
-- Comfortable walking into an existing codebase, finding what's broken and fixing it
+- Primary stack: Next.js, React, TypeScript and Node.js
+- Experience across SaaS, AI products, booking platforms and industry-specific systems
+- Comfortable starting from scratch or taking over an existing codebase
 - Based in Pakistan, working with clients worldwide
 
 ---
 
-### Featured work
+### Selected projects
 
-#### Restoration and disaster recovery
-
-| Project | What I worked on |
-|---|---|
-| **CARSI** | Platform for the restoration industry covering training, courses and the learner experience |
-| **Disaster Recovery** | Web platform for a disaster recovery and property restoration business |
-| **Optix** | Full stack product work on a restoration industry platform |
-
-#### SaaS and AI products
-
-| Project | What it is |
-|---|---|
-| **Imagine Anything** | AI image generator SaaS with credits, subscriptions and Stripe billing |
-| **Pulse Bot** | AI shopping agent that finds and compares products through chat |
-| **TRSRides** | Ride booking platform with live maps, scheduling and payments |
-| **Midhah** | Full stack web platform with admin panel and content management |
+| Project | Type | Overview |
+|---|---|---|
+| **Imagine Anything** | AI SaaS | AI image generation platform with credits, subscriptions and Stripe billing |
+| **Pulse Bot** | AI agent | Conversational shopping assistant that finds and compares products |
+| **CARSI** | Training platform | Online course and training platform |
+| **TRSRides** | Booking platform | Ride booking with live maps, scheduling and payments |
+| **Disaster Recovery** | Business platform | Web platform for a property restoration business |
+| **Optix** | Web application | Full stack product development |
+| **Midhah** | Web platform | Content platform with admin panel and content management |
 
 ---
 
-### Types of projects I take on
+### What I build
 
 | | |
 |---|---|
-| **Industry platforms** | Operations, job management and training systems built around how a specific industry actually works |
-| **SaaS products** | Auth, roles, subscriptions, billing, dashboards and admin panels |
-| **AI integrations** | Chatbots, AI agents, document search (RAG), automation and image generation |
-| **MVPs** | Getting a founder from idea to a launched product people can use |
-| **Booking and maps** | Scheduling, live tracking and location features with Google Maps |
-| **Rescue work** | Taking over half-finished or broken projects and getting them to production |
+| **SaaS products** | Authentication, roles, subscriptions, billing, dashboards and admin panels |
+| **AI features** | Chatbots, AI agents, document search (RAG), automation and image generation |
+| **MVPs** | Taking an idea to a launched, usable product |
+| **Business platforms** | Custom systems for operations, bookings, training and internal workflows |
+| **Project takeovers** | Stabilising unfinished or struggling projects and getting them to production |
 
 ---
 
-### How I approach problems
+### How I work
 
-1. **Understand the business first.** What's costing time or money right now, and who feels it.
-2. **Cut it down.** Find the smallest version that solves the real problem, then build that first.
-3. **Build it to last.** Clean TypeScript, sensible data models and code the next developer can read.
-4. **Ship and measure.** Get it live, watch how people use it, then improve what matters.
+**Understand the problem.** Start with what the business needs, not with the tech.<br>
+**Scope it sharply.** Build the version that solves the core problem first.<br>
+**Write maintainable code.** Typed, structured and easy for the next developer to pick up.<br>
+**Ship and iterate.** Get it in front of users, then improve based on real usage.
 
 ---
 
-### Tech I work with
-
-**Frontend**
+### Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css" />
-</p>
-
-**Backend and databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,prisma" />
-</p>
-
-**Cloud and tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,vercel,git,github,docker,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,postgres,mongodb,mysql,prisma,aws,vercel,docker,git" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-0F172A?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-0F172A?style=flat-square&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Maps%20API-0F172A?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
 
-### GitHub stats
+### GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rana-muzamil&show_icons=true&hide_border=true&theme=transparent&title_color=6366F1&icon_color=6366F1&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=rana-muzamil&hide_border=true&theme=transparent&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rana-muzamil&show_icons=true&hide_border=true&theme=transparent&title_color=0D9488&icon_color=0D9488&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=rana-muzamil&hide_border=true&theme=transparent&ring=0D9488&fire=0D9488&currStreakLabel=0D9488" />
 </div>
 
 ---
 
-### Let's work together
+### Get in touch
 
-Got a problem that needs solving or a product that needs building? Send me a message and tell me what's going on.
-
-<img src="https://komarev.com/ghpvc/?username=rana-muzamil&color=6366F1&style=flat-square&label=Profile+views" />
+Have a product to build or a problem to solve? I'm open to new projects.
