@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3500&pause=900&color=6366F1&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Rana+Muzamil;Full+Stack+%26+Frontend+Developer;I+build+MVPs%2C+SaaS+and+AI+products" alt="Rana Muzamil" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3500&pause=900&color=6366F1&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Rana+Muzamil;Senior+Full+Stack+Developer;I+solve+business+problems+with+software;Restoration+tech+%E2%80%A2+SaaS+%E2%80%A2+AI+products" alt="Rana Muzamil" />
 
 <p>
-  <img src="https://img.shields.io/badge/Open%20to-New%20Projects-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Senior-Full%20Stack%20Developer-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Problem%20Solving-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-New%20Projects-14b8a6?style=for-the-badge" />
 </p>
 
 </div>
@@ -12,27 +14,59 @@
 
 ### About me
 
-Founders come to me with an idea and a deadline. I turn that into a working product people can actually use.
+Most projects that land on my desk don't start with a spec. They start with a problem: a slow manual process, a system that can't keep up, a team buried in spreadsheets, or an idea that needs to become a real product fast.
 
-Most of my work is MVPs, SaaS apps and AI features for startups and growing businesses. I handle the whole thing: frontend, backend, database, payments, deployment. Lately a lot of it has been AI: chatbots, agents, image generation and document assistants built on the OpenAI API.
+That's the part I like. I figure out what's actually going on, decide what to build, and then build it end to end: frontend, backend, database, integrations, AI and deployment.
 
-- Next.js, React, TypeScript and Node.js day to day
-- Comfortable owning a project from first commit to launch
+A big part of my recent work has been in the **restoration and disaster recovery industry**, building the platforms that companies use to train people, manage jobs and run their day to day operations.
+
+- Senior full stack developer working mainly with Next.js, React, TypeScript and Node.js
+- I own projects from the first conversation to production, and after
+- Comfortable walking into an existing codebase, finding what's broken and fixing it
 - Based in Pakistan, working with clients worldwide
 
 ---
 
-### Things I've built
+### Featured work
 
-| Project | What it is | Built with |
-|---|---|---|
-| **Imagine Anything** | AI image generator SaaS with credits, subscriptions and a prompt-to-image flow | Next.js, OpenAI API, Stripe, PostgreSQL |
-| **Wakeel AI** | Legal AI assistant that answers legal questions and helps with drafting documents | Next.js, Node.js, OpenAI API |
-| **Pulse Bot** | AI shopping agent that finds and compares products from a chat | React, Node.js, OpenAI API |
-| **Alisuq** | Multi-vendor ecommerce marketplace with seller dashboards and checkout | Next.js, Node.js, MongoDB, Stripe |
-| **TRSRides** | Ride booking platform with live maps, scheduling and payments | React, Node.js, Google Maps API |
-| **Midhah** | Full stack web platform with admin panel and content management | Next.js, Express, MySQL |
-| **PaperMaker** | Full stack app for generating and managing exam papers | React, Node.js, MongoDB |
+#### Restoration and disaster recovery
+
+| Project | What I worked on |
+|---|---|
+| **CARSI** | Platform for the restoration industry covering training, courses and the learner experience |
+| **Disaster Recovery** | Web platform for a disaster recovery and property restoration business |
+| **Optix** | Full stack product work on a restoration industry platform |
+
+#### SaaS and AI products
+
+| Project | What it is |
+|---|---|
+| **Imagine Anything** | AI image generator SaaS with credits, subscriptions and Stripe billing |
+| **Pulse Bot** | AI shopping agent that finds and compares products through chat |
+| **TRSRides** | Ride booking platform with live maps, scheduling and payments |
+| **Midhah** | Full stack web platform with admin panel and content management |
+
+---
+
+### Types of projects I take on
+
+| | |
+|---|---|
+| **Industry platforms** | Operations, job management and training systems built around how a specific industry actually works |
+| **SaaS products** | Auth, roles, subscriptions, billing, dashboards and admin panels |
+| **AI integrations** | Chatbots, AI agents, document search (RAG), automation and image generation |
+| **MVPs** | Getting a founder from idea to a launched product people can use |
+| **Booking and maps** | Scheduling, live tracking and location features with Google Maps |
+| **Rescue work** | Taking over half-finished or broken projects and getting them to production |
+
+---
+
+### How I approach problems
+
+1. **Understand the business first.** What's costing time or money right now, and who feels it.
+2. **Cut it down.** Find the smallest version that solves the real problem, then build that first.
+3. **Build it to last.** Clean TypeScript, sensible data models and code the next developer can read.
+4. **Ship and measure.** Get it live, watch how people use it, then improve what matters.
 
 ---
 
@@ -50,7 +84,7 @@ Most of my work is MVPs, SaaS apps and AI features for startups and growing busi
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,prisma" />
 </p>
 
-**Cloud, tools and AI**
+**Cloud and tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=aws,vercel,git,github,docker,vscode,postman" />
@@ -61,15 +95,6 @@ Most of my work is MVPs, SaaS apps and AI features for startups and growing busi
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
-
----
-
-### What I can help you with
-
-- **MVPs for founders.** Get from idea to a launched product in weeks, not months.
-- **AI integrations.** Chatbots, AI agents, RAG over your documents, image generation.
-- **SaaS builds.** Auth, subscriptions with Stripe, dashboards, admin panels.
-- **Frontend work.** Clean, fast Next.js and React interfaces that match your design.
 
 ---
 
@@ -84,7 +109,6 @@ Most of my work is MVPs, SaaS apps and AI features for startups and growing busi
 
 ### Let's work together
 
-Have a product to build or an MVP to ship? Send me a message.
-
+Got a problem that needs solving or a product that needs building? Send me a message and tell me what's going on.
 
 <img src="https://komarev.com/ghpvc/?username=rana-muzamil&color=6366F1&style=flat-square&label=Profile+views" />
